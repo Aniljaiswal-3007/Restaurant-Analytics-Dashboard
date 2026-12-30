@@ -103,9 +103,9 @@ streamlit run app.py
 
 Aspiring Data Analyst
 
-GitHub: [Your GitHub Profile](https://github.com/YOUR_USERNAME)
+GitHub: [GitHub Profile](https://github.com/Aniljaiswal-3007)
 
-LinkedIn: [Your LinkedIn Profile](https://www.linkedin.com/)
+LinkedIn: [LinkedIn Profile](https://www.linkedin.com/aniljaiswal3007)
 
 ---
 
