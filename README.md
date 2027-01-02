@@ -4,6 +4,12 @@ Interactive Restaurant Sales &amp; Employee Analytics Dashboard using Python
 
 ## 📌 Project Overview
 
+## 🚀 Live Demo
+
+Try the live Restaurant Analytics Dashboard here:
+
+👉 [**Open Live Dashboard**](https://restaurant-analytics-dashboard.streamlit.app/)
+
 An interactive Restaurant Analytics Dashboard developed using Python, Streamlit, Pandas, NumPy, and Plotly.
 
 This project analyzes restaurant sales performance, employee productivity, departmental revenue, and business KPIs through interactive visualizations and 3D charts.
